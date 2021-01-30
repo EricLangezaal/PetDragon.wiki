@@ -6,10 +6,10 @@ In order to build against PetDragon, you have to add it as a local dependency. I
 Either add this jar to your local Maven repository or use a system dependency to link to the file itself. For both, use the following (along with a `systemPath` for the second option):
 ```
 <dependencies>
-     <dependency>
-            <groupId>com.ericdebouwer</groupId>
-            <artifactId>PetDragon</artifactId>
-            <version>1.4.2</version> <!-- replace with the latest version -->
+   <dependency>
+       <groupId>com.ericdebouwer</groupId>
+       <artifactId>PetDragon</artifactId>
+       <version>1.4.2</version> <!-- replace with the latest version -->
    </dependency>
 </dependencies>
 ```
