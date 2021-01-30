@@ -1,5 +1,5 @@
 # **Hook into PetDragon using the developer API**
-Before you can actually build against PetDragon, you first have to import it into your project.
+This step-by-step tutorial explains how you can make your plugin hook into PetDragon.
 
 ## **Import with Maven**
 In order to build against PetDragon, you have to add it as a local dependency. I highly advise you to build against the special [sources-jar](https://github.com/EricLangezaal/PetDragon/blob/master/PetDragon-1.4.2-sources.jar), as that allows you to use the **JavaDoc**.
