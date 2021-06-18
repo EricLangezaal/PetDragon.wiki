@@ -38,3 +38,5 @@ EnderDragon dragon = PetDragonAPI.getInstance().spawnDragon(player.getLocation()
 ```
 
 If you want to know how to use a method, make sure to look at the JavaDoc (explained in the section above). If you have any question, you can always ask them here or on Spigot.
+
+## Next -> [Custom PetDragon events](https://github.com/EricLangezaal/PetDragon/wiki/Custom-Events)
