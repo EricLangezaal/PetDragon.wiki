@@ -9,7 +9,7 @@ Either add this jar to your local Maven repository or use a system dependency to
    <dependency>
        <groupId>com.ericdebouwer</groupId>
        <artifactId>PetDragon</artifactId>
-       <version>1.4.2</version> <!-- replace with the latest version -->
+       <version>1.5</version> <!-- replace with the latest version -->
    </dependency>
 </dependencies>
 ```
