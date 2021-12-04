@@ -2,7 +2,7 @@
 This step-by-step tutorial explains how you can make your plugin hook into PetDragon.
 
 ## **Import with Maven**
-In order to build against PetDragon, you have to add it as a local dependency. I highly advise you to build against the special [sources-jar](https://github.com/EricLangezaal/PetDragon/blob/master/PetDragon-1.5.1-sources.jar), as that allows you to use the **JavaDoc**.
+In order to build against PetDragon, you have to add it as a local dependency. I highly advise you to build against the special [sources-jar](https://github.com/EricLangezaal/PetDragon/blob/master/PetDragon-1.5.2-sources.jar), as that allows you to use the **JavaDoc**.
 Either add this jar to your local Maven repository or use a system dependency to link to the file itself. For both, use the following (along with a `systemPath` for the second option):
 ```XML
 <dependencies>
