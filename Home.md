@@ -25,7 +25,7 @@ depend: [PetDragon]
 ```
 
 ## **Using the API**
-Once everything is setup, you can start using the API. All available methods can be found under the `PetDragonAPI` class. You can for example spawn a PetDragon for a player, in quite a similar fashion to how you spawn entities in the Spigot API. In the example below I spawn a dragon, and rename it to "Hello World" before it is spawned in.
+Once everything is setup, you can start using the API. All available methods can be found under the [`PetDragonAPI`](https://github.com/EricLangezaal/PetDragon/blob/master/core/src/main/java/com/ericdebouwer/petdragon/api/PetDragonAPI.java) class. You can for example spawn a PetDragon for a player, in quite a similar fashion to how you spawn entities in the Spigot API. In the example below I spawn a dragon, and rename it to "Hello World" before it is spawned in.
 ```Java
 Player player = ...
 EnderDragon dragon = PetDragonAPI.getInstance().spawnDragon(player.getLocation(), player.getUniqueId(), (dragon) -> {
