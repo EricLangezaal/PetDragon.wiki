@@ -24,9 +24,6 @@ main: your.main.path.here
 depend: [PetDragon]
 ```
 
-## **Loading the JavaDoc**
-As stated above, please make sure you build against the sources-jar, which has a built-in JavaDoc. To load JavaDocs in Intellij IDEA, right-click on your `pom.xml` -> Maven -> Download Sources and Documentation. In Eclipse you have to click on your project folder -> Maven -> Download JavaDoc.
-
 ## **Using the API**
 Once everything is setup, you can start using the API. All available methods can be found under the `PetDragonAPI` class. You can for example spawn a PetDragon for a player, in quite a similar fashion to how you spawn entities in the Spigot API. In the example below I spawn a dragon, and rename it to "Hello World" before it is spawned in.
 ```Java
